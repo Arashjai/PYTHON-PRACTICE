@@ -11,4 +11,4 @@ elif a>= mablagh >=b :
     print(mablagh_nahayi)
 else:
     print(mablagh)
-          
+        
