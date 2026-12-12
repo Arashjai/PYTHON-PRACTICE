@@ -1,6 +1,5 @@
 n=int(input())#in range 2<n<1000
-if 1000<=n<=2:
-    print("invalid input")
+if 2<=n<=1000:
     print(n)
     while n!=1:
         if n%2==0:
